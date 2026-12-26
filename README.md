@@ -1,7 +1,7 @@
 <p align="center"><a href="https://www.chandanchaudhary.in" target="_blank"><img width="100%" alt="Chandan" src="https://github.com/iamchandanchaudhary/iamchandanchaudhary/blob/main/Chandan-Cover.png" /></a></p>
 
 <h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=35&color=ff4d00&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello+👋,+from+Chandan;Software+Developer;+Open+Source+Contributor;+Devops;+DSA(Java);Freelancer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=35&color=ff4d00&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello+👋,+from+Chandan;Software+Developer;+Open+Source+Contributor;+Devops;+DSA(Java);Freelancer;App+Developer" />
 </h2>
 
 <!-- Top Introduction: Start -->
